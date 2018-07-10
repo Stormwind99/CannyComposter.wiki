@@ -1,3 +1,4 @@
+## Composter
 
 Minecraft mod: Compost stuff!  Turn excess organic material and rotted food into nutrients for plants.
 
