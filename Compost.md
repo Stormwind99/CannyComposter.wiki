@@ -1,3 +1,7 @@
+Turn excess organic material and rotted food into nutrients for plants.
+
+![Compost](https://github.com/Stormwind99/Composter/blob/master/other/screenshots/item-compost.png)
+
 Compost is not crafted directly, but can be manufactured from organic material in a [compost bin](Compost-Bin).
 
 ![Composting](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/gui-composting.png)
