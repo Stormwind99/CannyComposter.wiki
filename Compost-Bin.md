@@ -1,5 +1,12 @@
 A compost bin is is used for the creation of [compost](Compost).
 
-Many types of organic matter such as seeds, leaves, plants, flowers, and food can be piled into the compost bin's 3x3 storage grid. This material will be slowly consumed and turned into compost at a ratio of 8:1.
+![Compost bin item](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/item-compost_bin.png)
 
 Compost bins are crafted with sticks and planks.
+
+![Compost bin recipe](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/recipe-compost_bin.png)
+
+Many types of organic matter such as seeds, leaves, plants, flowers, and food can be piled into the compost bin's 3x3 storage grid. This material will be slowly consumed and turned into compost.
+
+![Composting GUI](https://github.com/Stormwind99/Composter/blob/master/other/screenshots/gui-composting.png)
+
