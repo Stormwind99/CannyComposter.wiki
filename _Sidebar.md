@@ -1,6 +1,7 @@
 * [Home](https://github.com/Stormwind99/Composter/wiki/Home)
-* [Compost bin](Compost-bin)
-* [Compost](Compost)
+* Blocks and Items
+  * [Compost bin](Compost-bin)
+  * [Compost](Compost)
 * [Configuration](Configuration)
-   * [composter.cfg](Config file)
+   * [Configuration file](Configuration-file)
 * [Compatibility](Compatibility)
