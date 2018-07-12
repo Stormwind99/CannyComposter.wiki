@@ -1,4 +1,4 @@
-Configure 
+Configure compost strength (relative to bonemeal), the resulting item from the compost bin (defaults to compost)
 
 ![Main config](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/config-main.png)
 
