@@ -2,7 +2,10 @@ The mod come pre-configured with default settings - so configuration is only nee
 
 ## Main config menu
 
-Configure compost strength (relative to bonemeal), the resulting item from the compost bin (defaults to compost), eenable or disable compost acting like bonemeal, and access the item configuration menu.
+* Compost strength (relative to bonemeal)
+* Compost item - the resulting item from the compost bin (defaults to compost)
+* Enable compost bonemeal - enable or disable compost acting like bonemeal
+* Items - access the item configuration menu.
 
 ![Main config](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/config-main.png)
 
