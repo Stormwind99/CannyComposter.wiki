@@ -7,17 +7,17 @@ The mod come pre-configured with default settings - so configuration is only nee
 * Enable compost bonemeal - enable or disable compost acting like bonemeal
 * Items - access the item configuration menu.
 
-![Main config](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/config-main.png)
+![Main config](https://github.com/Stormwind99/CannyComposter/raw/master/other/screenshots/config-main.png)
 
 ## Items config menu
 
-![Items config](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/config-items.png)
+![Items config](https://github.com/Stormwind99/CannyComposter/raw/master/other/screenshots/config-items.png)
 
 ## Compost item amount menu
 
 Configure the items that can decompose in the compost bin.
 
-![Amount config](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/config-amount.png)
+![Amount config](https://github.com/Stormwind99/CannyComposter/raw/master/other/screenshots/config-amount.png)
 
 * Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) that can decompose.  
    * The special `minecraft:food` entry will apply to all food (ItemFood instances) that aren't matched by another entry.

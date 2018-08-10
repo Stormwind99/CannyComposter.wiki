@@ -10,7 +10,7 @@ Use excess organic material, excess food, or [rotten food](https://github.com/St
 
 ## Screenshots
 
-![Steaming and empty compost bins](https://github.com/Stormwind99/Composter/raw/master/other/screenshots/screenshot-0.png)
+![Steaming and empty compost bins](https://github.com/Stormwind99/CannyComposter/raw/master/other/screenshots/screenshot-0.png)
 
 ## Credits
 
